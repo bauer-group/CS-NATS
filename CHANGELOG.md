@@ -4,6 +4,14 @@ All notable changes to this project are documented here. This file is maintained
 automatically by [semantic-release](https://github.com/semantic-release/semantic-release)
 on every release to `main`.
 
+## [0.1.24](https://github.com/bauer-group/CS-NATS/compare/v0.1.23...v0.1.24) (2026-12-12)
+
+### 🔧 Maintenance
+
+* **deps:** update base image python-alpine [skip ci] ([a019290](https://github.com/bauer-group/CS-NATS/commit/a019290f4a22a08edd1e3bcf019c5b3807e4f585))
+* update Dockerfile version to 0.1.23 ([c2a5e88](https://github.com/bauer-group/CS-NATS/commit/c2a5e882f9372a9e546ab80863b902940c72e199))
+* update Dockerfile version to 0.1.23 ([65f0fe5](https://github.com/bauer-group/CS-NATS/commit/65f0fe5f241c95324c480dde9e8ab0df33f51ee9))
+
 ## [0.1.23](https://github.com/bauer-group/CS-NATS/compare/v0.1.22...v0.1.23) (2026-12-09)
 
 ### 🔧 Maintenance
